@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-tool-loop"
+version = "0.1.0"
+description = "A small, dependency-free tool-calling agent for the xAI Grok API: sandboxed tools, retries, loop guards and HTML traces."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+grok-tool-loop = "grok_tool_loop.__main__:main"
+
+[tool.setuptools]
+packages = ["grok_tool_loop"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

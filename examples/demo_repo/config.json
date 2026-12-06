@@ -1,0 +1,6 @@
+{
+  "service": "tinyshop",
+  "port": 8081,
+  "currency": "EUR",
+  "debug": false
+}
